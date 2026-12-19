@@ -1,0 +1,1534 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ateliê Fabíola Santos | Papelaria Personalizada — Paraisópolis-MG</title>
+  <meta name="description" content="Papelaria artesanal e personalizada em Paraisópolis-MG. Topos de bolo, papel de arroz, lembrancinhas e kits para festas feitos com carinho." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            creme: '#FDFBF7',
+            rosaCha: '#F6E8EC',
+            rosaAntigo: '#C87D8C',
+            rosaEscuro: '#A85F6E',
+            lavanda: '#EFEBF8',
+            dourado: '#B5945B',
+            marrom: '#3D3134',
+            marromSuave: '#6E5D61'
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            soft: '0 8px 30px rgba(61, 49, 52, 0.06)',
+            card: '0 4px 20px rgba(61, 49, 52, 0.05)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { background-color: #FDFBF7; color: #3D3134; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .fade-in { animation: fadeIn 0.25s ease-out; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-rosaCha selection:text-marrom">
+
+  <!-- =========================================================
+       CABEÇALHO (SEM BOTÃO ADMIN)
+       ========================================================= -->
+  <header class="sticky top-0 z-40 bg-creme/90 backdrop-blur-md border-b border-rosaCha/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-4">
+      <a href="#catalogo" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-full bg-rosaCha border border-dourado/30 flex items-center justify-center text-rosaEscuro font-serif font-semibold text-lg shadow-sm group-hover:scale-105 transition">
+          FS
+        </div>
+        <div>
+          <span id="brand-name-header" class="block font-serif text-lg sm:text-xl font-semibold text-marrom leading-tight">
+            Ateliê Fabíola Santos
+          </span>
+          <span id="brand-subtitle-header" class="block text-[11px] uppercase tracking-[0.18em] text-dourado font-medium">
+            Papelaria Personalizada
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-marromSuave">
+        <a href="#catalogo" class="hover:text-rosaEscuro transition">Catálogo</a>
+        <a href="#pedido-rapido" class="hover:text-rosaEscuro transition">Fazer Pedido</a>
+        <a href="#galeria" class="hover:text-rosaEscuro transition">Galeria</a>
+        <a href="#como-encomendar" class="hover:text-rosaEscuro transition">Como Encomendar</a>
+        <a href="#depoimentos" class="hover:text-rosaEscuro transition">Mural de Carinho</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a id="header-instagram-btn" href="https://www.instagram.com/fabiola.santos.18847" target="_blank" rel="noopener noreferrer"
+           aria-label="Instagram"
+           class="w-9 h-9 rounded-full border border-rosaAntigo/30 bg-white flex items-center justify-center text-marromSuave hover:text-rosaEscuro hover:border-rosaAntigo transition">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <button onclick="openWhatsAppGeneral()"
+                class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-rosaAntigo hover:bg-rosaEscuro text-white text-xs sm:text-sm font-medium shadow-sm transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         SEÇÃO 1: NOSSO CATÁLOGO (ABERTURA DIRETA + PAGINAÇÃO)
+         ========================================================= -->
+    <section id="catalogo" class="pt-8 pb-16 sm:pt-12 sm:pb-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-2xl mx-auto mb-8">
+          <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.22em] text-dourado mb-2">
+            Feito à mão com carinho • <span id="hero-city-label">Paraisópolis - MG</span>
+          </span>
+          <h1 class="font-serif text-3xl sm:text-4xl font-semibold text-marrom mb-3">
+            Nosso Catálogo
+          </h1>
+          <p class="text-sm sm:text-base text-marromSuave">
+            Escolha sua categoria favorita ou busque o item ideal para tornar sua comemoração inesquecível.
+          </p>
+        </div>
+
+        <!-- Busca e Filtros de Categorias Dinâmicas -->
+        <div class="bg-white rounded-2xl p-4 sm:p-5 border border-rosaCha shadow-card mb-8">
+          <div class="relative mb-4">
+            <svg class="w-4 h-4 text-marromSuave/60 absolute left-4 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.35-4.35"></path>
+            </svg>
+            <input id="catalog-search" type="text" placeholder="Pesquisar por produto ou categoria..."
+                   class="w-full pl-11 pr-4 py-2.5 rounded-xl bg-creme border border-rosaCha text-sm text-marrom placeholder:text-marromSuave/50 focus:outline-none focus:border-rosaAntigo transition" />
+          </div>
+          <div id="category-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+        </div>
+
+        <!-- Grade de Produtos -->
+        <div id="products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Botão Carregar Mais (Catálogo) -->
+        <div id="products-load-more-wrap" class="hidden text-center mt-8">
+          <button onclick="loadMoreProducts()"
+                  class="px-7 py-2.5 rounded-full bg-white border border-rosaAntigo/50 text-sm font-medium text-marrom hover:bg-rosaCha/40 hover:border-rosaAntigo transition shadow-sm">
+            Carregar mais produtos (<span id="products-remaining-count">0</span> restantes)
+          </button>
+        </div>
+
+        <div id="empty-products" class="hidden text-center py-14 bg-white rounded-2xl border border-dashed border-rosaAntigo/40">
+          <p class="font-serif text-lg text-marrom mb-1">Nenhum produto encontrado nesta busca.</p>
+          <p class="text-sm text-marromSuave">Tente outra categoria ou clique em "Todos".</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 2: PEDIDO INTERATIVO DIRETO NO WHATSAPP
+         ========================================================= -->
+    <section id="pedido-rapido" class="py-14 bg-rosaCha/45 border-y border-rosaCha">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center">
+        <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.22em] text-dourado mb-2">
+          Atendimento Rápido
+        </span>
+        <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-marrom mb-3">
+          Faça seu Pedido pelo WhatsApp
+        </h2>
+        <p class="text-sm sm:text-base text-marromSuave mb-7 max-w-xl mx-auto">
+          Toque no que você precisa e já abra a conversa no WhatsApp com a mensagem pronta para combinarmos o tema, as cores e os detalhes.
+        </p>
+
+        <div id="quick-order-categories" class="flex flex-wrap justify-center gap-2.5 mb-7"></div>
+
+        <button onclick="openWhatsAppGeneral()"
+                class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-marrom hover:bg-rosaEscuro text-white text-sm font-semibold shadow-soft transition">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          <span>Conversar agora no WhatsApp</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 3: GALERIA DE TRABALHOS REALIZADOS (COM PAGINAÇÃO)
+         ========================================================= -->
+    <section id="galeria" class="py-16">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.22em] text-dourado mb-1.5">
+              Portfólio Artesanal
+            </span>
+            <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-marrom">
+              Trabalhos Já Realizados
+            </h2>
+          </div>
+          <div id="gallery-filters" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+        </div>
+
+        <div id="gallery-grid" class="grid grid-cols-2 md:grid-cols-4 gap-4"></div>
+
+        <!-- Botão Carregar Mais (Galeria) -->
+        <div id="gallery-load-more-wrap" class="hidden text-center mt-8">
+          <button onclick="loadMoreGallery()"
+                  class="px-7 py-2.5 rounded-full bg-white border border-rosaAntigo/50 text-sm font-medium text-marrom hover:bg-rosaCha/40 hover:border-rosaAntigo transition shadow-sm">
+            Carregar mais fotos (<span id="gallery-remaining-count">0</span> restantes)
+          </button>
+        </div>
+
+        <div id="empty-gallery" class="hidden text-center py-12 bg-white rounded-2xl border border-dashed border-rosaAntigo/40">
+          <p class="text-sm text-marromSuave">Em breve novas fotos dos nossos trabalhos artesanais por aqui.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 4: COMO ENCOMENDAR & LOCALIZAÇÃO
+         ========================================================= -->
+    <section id="como-encomendar" class="py-16 bg-white border-y border-rosaCha/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-xl mx-auto mb-10">
+          <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.22em] text-dourado mb-2">
+            Passo a Passo
+          </span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-marrom">
+            Como Encomendar
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+          <div class="p-6 rounded-2xl bg-creme border border-rosaCha">
+            <span class="w-9 h-9 rounded-full bg-rosaCha text-rosaEscuro font-serif font-semibold flex items-center justify-center mb-4">1</span>
+            <h3 class="font-serif text-lg font-semibold text-marrom mb-2">Escolha no Catálogo</h3>
+            <p class="text-sm text-marromSuave leading-relaxed">
+              Navegue pelas categorias, escolha os produtos desejados e clique no botão <strong>Pedir</strong> em qualquer item.
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-creme border border-rosaCha">
+            <span class="w-9 h-9 rounded-full bg-rosaCha text-rosaEscuro font-serif font-semibold flex items-center justify-center mb-4">2</span>
+            <h3 class="font-serif text-lg font-semibold text-marrom mb-2">Personalize os Detalhes</h3>
+            <p class="text-sm text-marromSuave leading-relaxed">
+              Pelo WhatsApp, definimos o tema, nome, idade, cores e quantidade para deixar tudo com a sua cara.
+            </p>
+          </div>
+          <div class="p-6 rounded-2xl bg-creme border border-rosaCha">
+            <span class="w-9 h-9 rounded-full bg-rosaCha text-rosaEscuro font-serif font-semibold flex items-center justify-center mb-4">3</span>
+            <h3 class="font-serif text-lg font-semibold text-marrom mb-2">Produção e Retirada</h3>
+            <p class="text-sm text-marromSuave leading-relaxed">
+              Após a confirmação, produzimos cada peça artesanalmente com capricho e combinamos a retirada ou entrega.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card de Localização -->
+        <div class="rounded-2xl bg-lavanda/60 border border-rosaCha p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div class="flex items-start gap-4">
+            <div class="w-11 h-11 rounded-xl bg-white border border-rosaCha flex items-center justify-center text-dourado shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.2em] text-dourado font-semibold">Localização</span>
+              <h3 id="location-city-text" class="font-serif text-xl font-semibold text-marrom">Paraisópolis - MG</h3>
+              <p class="text-sm text-marromSuave mt-0.5">
+                Atendimento em Paraisópolis e região. Retirada combinada pelo WhatsApp.
+              </p>
+            </div>
+          </div>
+          <a id="location-insta-link" href="https://www.instagram.com/fabiola.santos.18847" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white border border-rosaAntigo/40 text-sm font-medium text-marrom hover:border-rosaAntigo hover:text-rosaEscuro transition shrink-0">
+            Seguir no Instagram
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SEÇÃO 5: MURAL DE CARINHO (CHAT DE DEPOIMENTOS MODERÁVEL)
+         ========================================================= -->
+    <section id="depoimentos" class="py-16">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6">
+        <div class="text-center max-w-xl mx-auto mb-10">
+          <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.22em] text-dourado mb-2">
+            Avaliações e Recados
+          </span>
+          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-marrom mb-2">
+            Mural de Carinho
+          </h2>
+          <p class="text-sm text-marromSuave">
+            Já encomendou com a gente? Deixe seu recadinho e conte como foi sua experiência!
+          </p>
+        </div>
+
+        <div id="testimonials-list" class="space-y-4 mb-8"></div>
+
+        <div id="empty-testimonials" class="hidden text-center py-8 mb-8 bg-white rounded-2xl border border-dashed border-rosaAntigo/40">
+          <p class="text-sm text-marromSuave">Seja a primeira pessoa a deixar um recadinho no nosso Mural de Carinho!</p>
+        </div>
+
+        <form id="testimonial-form" class="bg-white rounded-2xl p-5 sm:p-6 border border-rosaCha shadow-card">
+          <h3 class="font-serif text-lg font-semibold text-marrom mb-4">Deixar um depoimento</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+            <div>
+              <label class="block text-xs font-medium text-marromSuave mb-1">Seu nome</label>
+              <input id="chat-name" type="text" required maxlength="80" placeholder="Ex: Maria Clara"
+                     class="w-full px-3.5 py-2.5 rounded-xl bg-creme border border-rosaCha text-sm focus:outline-none focus:border-rosaAntigo" />
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-marromSuave mb-1">Sua avaliação</label>
+              <div id="star-selector" class="flex items-center gap-1.5 h-[42px]"></div>
+              <input type="hidden" id="chat-rating" value="5" />
+            </div>
+          </div>
+          <div class="mb-4">
+            <label class="block text-xs font-medium text-marromSuave mb-1">Seu recado</label>
+            <textarea id="chat-message" rows="3" required maxlength="600" placeholder="Conte o que achou da sua encomenda..."
+                      class="w-full px-3.5 py-2.5 rounded-xl bg-creme border border-rosaCha text-sm focus:outline-none focus:border-rosaAntigo resize-none"></textarea>
+          </div>
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <span id="chat-status-note" class="text-xs text-marromSuave/80">
+              Os recados passam por moderação antes de aparecer no mural.
+            </span>
+            <button type="submit"
+                    class="px-6 py-2.5 rounded-full bg-rosaAntigo hover:bg-rosaEscuro text-white text-sm font-medium transition shrink-0">
+              Enviar recado
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       RODAPÉ (COM ACESSO RESTRITO DISCRETO)
+       ========================================================= -->
+  <footer class="bg-white border-t border-rosaCha py-10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <p id="footer-brand" class="font-serif text-base font-semibold text-marrom">Ateliê Fabíola Santos</p>
+        <p class="text-xs text-marromSuave mt-0.5">Papelaria Artesanal e Personalizada • <span id="footer-city">Paraisópolis - MG</span></p>
+      </div>
+      <div class="flex items-center gap-5 text-xs text-marromSuave">
+        <a id="footer-insta" href="https://www.instagram.com/fabiola.santos.18847" target="_blank" rel="noopener noreferrer" class="hover:text-rosaEscuro transition">Instagram</a>
+        <button onclick="openWhatsAppGeneral()" class="hover:text-rosaEscuro transition">WhatsApp</button>
+        <button onclick="openAdminGate()" class="inline-flex items-center gap-1 text-marromSuave/50 hover:text-marromSuave transition" title="Acesso exclusivo da administradora">
+          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span>Acesso Restrito</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+  <button onclick="openWhatsAppGeneral()" aria-label="Falar no WhatsApp"
+          class="fixed bottom-5 right-5 z-30 p-3.5 rounded-full bg-white border border-marrom/15 text-marrom shadow-soft hover:scale-105 hover:border-rosaAntigo hover:text-rosaEscuro transition">
+    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+  </button>
+
+  <!-- LIGHTBOX DA GALERIA -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeLightbox()">
+    <div class="relative max-w-3xl w-full" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute -top-10 right-0 text-white/80 hover:text-white text-sm">Fechar ✕</button>
+      <img id="lightbox-img" src="" alt="" class="w-full max-h-[80vh] object-contain rounded-xl bg-black/20" />
+      <p id="lightbox-caption" class="text-center text-white/90 text-sm mt-3"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL DE LOGIN COM GOOGLE (EXCLUSIVO fabiolagoulart.odonto@gmail.com)
+       ========================================================= -->
+  <div id="login-modal" class="fixed inset-0 z-50 hidden bg-marrom/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 sm:p-7 shadow-soft border border-rosaCha fade-in relative">
+      <button onclick="closeLoginModal()" class="absolute top-4 right-4 text-marromSuave hover:text-marrom text-lg">✕</button>
+
+      <div class="w-12 h-12 rounded-full bg-rosaCha/70 text-rosaEscuro flex items-center justify-center mx-auto mb-4">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+          <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+        </svg>
+      </div>
+
+      <h3 class="font-serif text-2xl font-semibold text-marrom text-center mb-2">
+        Painel Administrativo
+      </h3>
+      <p class="text-sm text-marromSuave text-center mb-6">
+        Acesso exclusivo da proprietária. Entre com a conta Google autorizada para gerenciar o catálogo.
+      </p>
+
+      <div id="login-error-box" class="hidden mb-4 p-3 rounded-xl bg-red-50 border border-red-200 text-xs text-red-700 text-center"></div>
+
+      <button id="google-login-btn" onclick="signInWithGoogle()"
+              class="w-full flex items-center justify-center gap-3 px-4 py-3 rounded-xl border border-gray-200 bg-white hover:bg-gray-50 text-sm font-semibold text-gray-700 shadow-sm transition">
+        <svg class="w-5 h-5" viewBox="0 0 24 24">
+          <path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
+          <path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
+          <path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
+          <path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
+        </svg>
+        <span>Entrar com o Google</span>
+      </button>
+
+      <p id="firebase-not-configured-note" class="hidden mt-4 text-[11px] text-amber-700 bg-amber-50 border border-amber-200 rounded-xl p-3 leading-relaxed">
+        <strong>Atenção:</strong> configure o Firebase e o Cloudinary em <code>firebase-config.js</code> para ativar o Login com Google e o envio ilimitado de fotos na nuvem.
+      </p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       PAINEL ADMINISTRATIVO COMPLETO
+       ========================================================= -->
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden bg-marrom/55 backdrop-blur-sm flex items-center justify-center p-2 sm:p-4">
+    <div class="bg-creme rounded-2xl max-w-4xl w-full max-h-[92vh] flex flex-col shadow-soft border border-rosaCha overflow-hidden fade-in">
+      <!-- Topo do Painel -->
+      <div class="bg-white px-5 py-4 border-b border-rosaCha flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="font-serif text-xl font-semibold text-marrom">Painel Administrativo</h2>
+          <p class="text-xs text-marromSuave">
+            Conectada como: <strong id="admin-user-email" class="text-rosaEscuro"></strong>
+            <span id="cloudinary-status-badge" class="ml-2 inline-block px-2 py-0.5 rounded-full text-[10px] font-medium"></span>
+          </p>
+        </div>
+        <div class="flex items-center gap-2">
+          <button onclick="signOutAdmin()" class="px-3.5 py-1.5 rounded-full border border-red-200 text-red-600 hover:bg-red-50 text-xs font-medium transition">
+            Sair da conta
+          </button>
+          <button onclick="closeAdminModal()" class="px-3.5 py-1.5 rounded-full bg-marrom text-white text-xs font-medium hover:bg-rosaEscuro transition">
+            Fechar
+          </button>
+        </div>
+      </div>
+
+      <!-- Abas -->
+      <div class="bg-white px-5 border-b border-rosaCha flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <button onclick="switchAdminTab('produtos')" data-tab="produtos" class="admin-tab px-4 py-3 text-xs sm:text-sm font-semibold border-b-2 border-rosaAntigo text-rosaEscuro whitespace-nowrap">Produtos</button>
+        <button onclick="switchAdminTab('categorias')" data-tab="categorias" class="admin-tab px-4 py-3 text-xs sm:text-sm font-medium border-b-2 border-transparent text-marromSuave whitespace-nowrap">Categorias</button>
+        <button onclick="switchAdminTab('galeria')" data-tab="galeria" class="admin-tab px-4 py-3 text-xs sm:text-sm font-medium border-b-2 border-transparent text-marromSuave whitespace-nowrap">Galeria (Upload em Lote)</button>
+        <button onclick="switchAdminTab('depoimentos')" data-tab="depoimentos" class="admin-tab px-4 py-3 text-xs sm:text-sm font-medium border-b-2 border-transparent text-marromSuave whitespace-nowrap">Chat & Depoimentos</button>
+        <button onclick="switchAdminTab('config')" data-tab="config" class="admin-tab px-4 py-3 text-xs sm:text-sm font-medium border-b-2 border-transparent text-marromSuave whitespace-nowrap">Configurações & Backup</button>
+      </div>
+
+      <!-- Conteúdo das Abas -->
+      <div class="p-5 overflow-y-auto flex-1 space-y-6">
+
+        <!-- ABA: PRODUTOS -->
+        <div id="tab-produtos" class="admin-panel space-y-6">
+          <form id="admin-product-form" class="bg-white p-5 rounded-2xl border border-rosaCha space-y-4">
+            <h3 id="product-form-title" class="font-serif text-lg font-semibold text-marrom">Adicionar Novo Produto</h3>
+            <input type="hidden" id="prod-id" />
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Nome do produto *</label>
+                <input id="prod-name" type="text" required placeholder="Ex: Topo de Bolo Jardim Encantado"
+                       class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Categoria *</label>
+                <select id="prod-category" required class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm"></select>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Preço (opcional)</label>
+                <input id="prod-price" type="text" placeholder="Ex: R$ 25,00 ou Sob consulta"
+                       class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Foto do produto (Cloudinary)</label>
+                <input id="prod-image-file" type="file" accept="image/*"
+                       class="w-full text-xs text-marromSuave file:mr-3 file:py-1.5 file:px-3 file:rounded-full file:border-0 file:bg-rosaCha file:text-rosaEscuro file:font-medium" />
+                <input type="hidden" id="prod-image-url" />
+                <p id="prod-upload-status" class="text-[11px] text-dourado mt-1 hidden"></p>
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs font-medium text-marromSuave mb-1">Descrição</label>
+              <textarea id="prod-desc" rows="2" placeholder="Detalhes do material, personalização, tamanho..."
+                        class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm resize-none"></textarea>
+            </div>
+            <div class="flex items-center gap-2">
+              <button id="prod-submit-btn" type="submit" class="px-5 py-2 rounded-full bg-rosaAntigo hover:bg-rosaEscuro text-white text-xs font-semibold transition">Salvar Produto</button>
+              <button type="button" onclick="resetProductForm()" class="px-4 py-2 rounded-full border border-rosaCha text-xs text-marromSuave hover:bg-creme">Limpar</button>
+            </div>
+          </form>
+
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h4 class="text-xs font-semibold uppercase tracking-wider text-marromSuave">
+                Produtos Cadastrados (<span id="admin-products-count">0</span>)
+              </h4>
+              <input id="admin-prod-search" type="text" placeholder="Filtrar produtos..."
+                     class="px-3 py-1 rounded-full bg-white border border-rosaCha text-xs w-44 sm:w-56" />
+            </div>
+            <div id="admin-products-list" class="space-y-2.5"></div>
+          </div>
+        </div>
+
+        <!-- ABA: CATEGORIAS -->
+        <div id="tab-categorias" class="admin-panel hidden space-y-6">
+          <form id="admin-category-form" class="bg-white p-5 rounded-2xl border border-rosaCha flex flex-col sm:flex-row gap-3">
+            <input id="new-category-name" type="text" required placeholder="Nome da nova categoria (ex: Caixas Personalizadas)"
+                   class="flex-1 px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+            <button type="submit" class="px-5 py-2 rounded-full bg-rosaAntigo hover:bg-rosaEscuro text-white text-xs font-semibold transition">Adicionar Categoria</button>
+          </form>
+          <div id="admin-categories-list" class="space-y-2"></div>
+        </div>
+
+        <!-- ABA: GALERIA (UPLOAD MÚLTIPLO EM LOTE) -->
+        <div id="tab-galeria" class="admin-panel hidden space-y-6">
+          <form id="admin-gallery-form" class="bg-white p-5 rounded-2xl border border-rosaCha space-y-4">
+            <div>
+              <h3 class="font-serif text-lg font-semibold text-marrom">Enviar Fotos para a Galeria</h3>
+              <p class="text-xs text-marromSuave mt-0.5">
+                Você pode selecionar <strong>várias fotos de uma vez</strong> (ex: 10, 20 ou 30 fotos) para publicar tudo de forma rápida.
+              </p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Selecionar foto(s) *</label>
+                <input id="gal-image-files" type="file" accept="image/*" multiple required
+                       class="w-full text-xs text-marromSuave file:mr-2 file:py-1.5 file:px-3 file:rounded-full file:border-0 file:bg-rosaCha file:text-rosaEscuro" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Categoria</label>
+                <select id="gal-category" class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm"></select>
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Legenda padrão (opcional)</label>
+                <input id="gal-caption" type="text" placeholder="Ex: Tema Borboletas"
+                       class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+              </div>
+            </div>
+
+            <!-- Barra de Progresso do Upload em Lote -->
+            <div id="gal-progress-wrap" class="hidden space-y-1.5">
+              <div class="flex justify-between text-xs text-marromSuave">
+                <span id="gal-progress-text">Enviando fotos...</span>
+                <span id="gal-progress-pct">0%</span>
+              </div>
+              <div class="w-full h-2 bg-rosaCha rounded-full overflow-hidden">
+                <div id="gal-progress-bar" class="h-full bg-rosaAntigo transition-all duration-200" style="width: 0%"></div>
+              </div>
+            </div>
+
+            <button id="gal-submit-btn" type="submit" class="px-5 py-2 rounded-full bg-rosaAntigo hover:bg-rosaEscuro text-white text-xs font-semibold transition">
+              Publicar Foto(s)
+            </button>
+          </form>
+
+          <div>
+            <h4 class="text-xs font-semibold uppercase tracking-wider text-marromSuave mb-3">
+              Fotos na Galeria (<span id="admin-gallery-count">0</span>)
+            </h4>
+            <div id="admin-gallery-list" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-5 gap-3"></div>
+          </div>
+        </div>
+
+        <!-- ABA: CHAT & DEPOIMENTOS -->
+        <div id="tab-depoimentos" class="admin-panel hidden space-y-6">
+          <div class="bg-white p-4 rounded-2xl border border-rosaCha flex items-center justify-between gap-4">
+            <div>
+              <p class="text-sm font-semibold text-marrom">Aprovação manual de recados</p>
+              <p class="text-xs text-marromSuave">Quando ativado, novos recados enviados por clientes só aparecem no site após você aprovar.</p>
+            </div>
+            <label class="inline-flex items-center cursor-pointer">
+              <input id="cfg-moderate-chat" type="checkbox" class="sr-only peer" onchange="toggleChatModeration(this.checked)">
+              <div class="w-11 h-6 bg-gray-200 rounded-full peer peer-checked:bg-rosaAntigo after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:after:translate-x-full relative"></div>
+            </label>
+          </div>
+
+          <form id="admin-testimonial-form" class="bg-white p-5 rounded-2xl border border-rosaCha space-y-3">
+            <h3 class="font-serif text-base font-semibold text-marrom">Adicionar Depoimento Manualmente</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <input id="admin-dep-name" type="text" required placeholder="Nome da cliente"
+                     class="px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+              <select id="admin-dep-rating" class="px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm">
+                <option value="5">5 estrelas</option>
+                <option value="4">4 estrelas</option>
+                <option value="3">3 estrelas</option>
+              </select>
+            </div>
+            <textarea id="admin-dep-msg" rows="2" required placeholder="Depoimento recebido pelo WhatsApp ou Instagram..."
+                      class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm resize-none"></textarea>
+            <button type="submit" class="px-5 py-2 rounded-full bg-rosaAntigo hover:bg-rosaEscuro text-white text-xs font-semibold">Adicionar ao Mural</button>
+          </form>
+
+          <div id="admin-testimonials-list" class="space-y-3"></div>
+        </div>
+
+        <!-- ABA: CONFIGURAÇÕES & BACKUP -->
+        <div id="tab-config" class="admin-panel hidden space-y-6">
+          <form id="admin-config-form" class="bg-white p-5 rounded-2xl border border-rosaCha space-y-4">
+            <h3 class="font-serif text-lg font-semibold text-marrom">Dados da Loja</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Nome da Marca</label>
+                <input id="cfg-brand" type="text" class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">WhatsApp (DDD + número, só dígitos)</label>
+                <input id="cfg-whatsapp" type="text" placeholder="Ex: 5535999999999" class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Link do Instagram</label>
+                <input id="cfg-instagram" type="url" placeholder="https://www.instagram.com/..." class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-marromSuave mb-1">Cidade / Região</label>
+                <input id="cfg-city" type="text" class="w-full px-3.5 py-2 rounded-xl bg-creme border border-rosaCha text-sm" />
+              </div>
+            </div>
+            <button type="submit" class="px-5 py-2 rounded-full bg-rosaAntigo hover:bg-rosaEscuro text-white text-xs font-semibold transition">Salvar Configurações</button>
+          </form>
+
+          <div class="bg-white p-5 rounded-2xl border border-rosaCha flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h4 class="font-serif text-base font-semibold text-marrom">Backup de Segurança (JSON)</h4>
+              <p class="text-xs text-marromSuave">Exporte todos os produtos, links das fotos, categorias e depoimentos.</p>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="exportBackup()" class="px-4 py-2 rounded-full border border-rosaAntigo text-rosaEscuro text-xs font-semibold hover:bg-rosaCha/40">Exportar JSON</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast de Notificação -->
+  <div id="toast" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[60] hidden px-5 py-2.5 rounded-full bg-marrom text-white text-xs font-medium shadow-soft"></div>
+
+  <!-- Configuração do Firebase + Cloudinary -->
+  <script src="firebase-config.js"></script>
+
+  <!-- Lógica Principal (Firebase Auth + Firestore em Coleções + Cloudinary) -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+    import { getAuth, GoogleAuthProvider, signInWithPopup, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+    import { getFirestore, doc, setDoc, onSnapshot, collection, addDoc, updateDoc, deleteDoc, query, orderBy } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+    const ADMIN_EMAIL = (window.ADMIN_EMAIL || "fabiolagoulart.odonto@gmail.com").toLowerCase();
+    const PRODUCTS_PAGE_SIZE = 12;
+    const GALLERY_PAGE_SIZE = 16;
+
+    const DEFAULT_CONFIG = {
+      brandName: "Ateliê Fabíola Santos",
+      subtitle: "Papelaria Personalizada",
+      whatsapp: "",
+      instagram: "https://www.instagram.com/fabiola.santos.18847",
+      city: "Paraisópolis - MG",
+      moderateChat: true,
+      categories: [
+        "Papel de Arroz Personalizado",
+        "Topos de Bolo",
+        "Lembrancinhas Personalizadas",
+        "Papelaria Artesanal",
+        "Kits Personalizados",
+        "Produtos para Festas e Comemorações"
+      ]
+    };
+
+    const DEMO_PRODUCTS = [
+      {
+        id: "modelo-1",
+        name: "Papel de Arroz Personalizado",
+        category: "Papel de Arroz Personalizado",
+        price: "Sob consulta",
+        description: "Personalizado com o tema, foto ou nome desejado. (Edite ou substitua este modelo no Painel Administrativo).",
+        image: "",
+        createdAt: 3
+      },
+      {
+        id: "modelo-2",
+        name: "Topo de Bolo Personalizado",
+        category: "Topos de Bolo",
+        price: "Sob consulta",
+        description: "Produzido artesanalmente em camadas para dar destaque especial ao bolo. (Edite no Painel Administrativo).",
+        image: "",
+        createdAt: 2
+      },
+      {
+        id: "modelo-3",
+        name: "Lembrancinhas Personalizadas",
+        category: "Lembrancinhas Personalizadas",
+        price: "Sob consulta",
+        description: "Caixinhas e mimos personalizados no tema da sua comemoração. (Edite no Painel Administrativo).",
+        image: "",
+        createdAt: 1
+      }
+    ];
+
+    let siteConfig = structuredClone(DEFAULT_CONFIG);
+    let products = [];
+    let gallery = [];
+    let testimonials = [];
+
+    let activeCategory = "Todos";
+    let activeGalleryCategory = "Todos";
+    let searchQuery = "";
+    let adminProdSearch = "";
+    let visibleProductsCount = PRODUCTS_PAGE_SIZE;
+    let visibleGalleryCount = GALLERY_PAGE_SIZE;
+
+    let currentUser = null;
+    let firebaseReady = false;
+    let cloudinaryReady = false;
+    let auth = null;
+    let db = null;
+
+    // Verificar Cloudinary
+    const cCfg = window.CLOUDINARY_CONFIG;
+    if (cCfg && cCfg.cloudName && !cCfg.cloudName.includes("COLE_SEU") && cCfg.uploadPreset && !cCfg.uploadPreset.includes("COLE_SEU")) {
+      cloudinaryReady = true;
+    }
+
+    // Inicializar Firebase
+    const fCfg = window.FIREBASE_CONFIG;
+    if (fCfg && fCfg.apiKey && !fCfg.apiKey.includes("COLE_SUA")) {
+      try {
+        const app = initializeApp(fCfg);
+        auth = getAuth(app);
+        db = getFirestore(app);
+        firebaseReady = true;
+        setupFirebaseListeners();
+      } catch (e) {
+        console.error("Erro ao inicializar Firebase:", e);
+      }
+    } else {
+      products = structuredClone(DEMO_PRODUCTS);
+    }
+
+    // Otimização automática de URL do Cloudinary para abrir rápido no celular
+    function optimizeCloudinaryUrl(url, width = 700) {
+      if (!url || !url.includes("res.cloudinary.com") || !url.includes("/upload/")) return url;
+      return url.replace("/upload/", `/upload/f_auto,q_auto,w_${width},c_limit/`);
+    }
+
+    // Upload para o Cloudinary (plano gratuito)
+    async function uploadImageToCloudinary(file) {
+      if (!cloudinaryReady) {
+        throw new Error("Cloudinary não configurado em firebase-config.js");
+      }
+      const formData = new FormData();
+      formData.append("file", file);
+      formData.append("upload_preset", window.CLOUDINARY_CONFIG.uploadPreset);
+
+      const endpoint = `https://api.cloudinary.com/v1_1/${window.CLOUDINARY_CONFIG.cloudName}/image/upload`;
+      const res = await fetch(endpoint, { method: "POST", body: formData });
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(errData.error?.message || "Falha no envio da imagem ao Cloudinary");
+      }
+      const data = await res.json();
+      return data.secure_url;
+    }
+
+    function setupFirebaseListeners() {
+      // 1. Configurações e categorias
+      onSnapshot(doc(db, "siteData", "config"), (snap) => {
+        if (snap.exists()) {
+          siteConfig = { ...DEFAULT_CONFIG, ...snap.data() };
+        }
+        renderBrandInfo();
+        renderCategoryFilters();
+        renderQuickOrderButtons();
+        renderGalleryFilters();
+        renderAdminCategories();
+      });
+
+      // 2. Coleção separada de Produtos
+      onSnapshot(query(collection(db, "produtos"), orderBy("createdAt", "desc")), (snap) => {
+        products = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        renderProducts();
+        renderAdminProducts();
+      });
+
+      // 3. Coleção separada de Galeria
+      onSnapshot(query(collection(db, "galeria"), orderBy("createdAt", "desc")), (snap) => {
+        gallery = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        renderGallery();
+        renderAdminGallery();
+      });
+
+      // 4. Coleção separada de Depoimentos
+      onSnapshot(query(collection(db, "depoimentos"), orderBy("createdAt", "desc")), (snap) => {
+        testimonials = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+        renderTestimonials();
+        renderAdminTestimonials();
+      });
+
+      // 5. Autenticação Google
+      onAuthStateChanged(auth, async (user) => {
+        if (user && (user.email || "").toLowerCase() === ADMIN_EMAIL) {
+          currentUser = user;
+          document.getElementById("admin-user-email").textContent = user.email;
+        } else {
+          if (user) await signOut(auth);
+          currentUser = null;
+        }
+      });
+    }
+
+    async function saveSiteConfig() {
+      if (firebaseReady && currentUser && currentUser.email.toLowerCase() === ADMIN_EMAIL) {
+        await setDoc(doc(db, "siteData", "config"), siteConfig);
+      }
+    }
+
+    // =========================================================
+    // RENDERIZAÇÃO PÚBLICA
+    // =========================================================
+    function renderAll() {
+      renderBrandInfo();
+      renderCategoryFilters();
+      renderProducts();
+      renderQuickOrderButtons();
+      renderGalleryFilters();
+      renderGallery();
+      renderTestimonials();
+      renderAdminCategories();
+      renderAdminProducts();
+      renderAdminGallery();
+      renderAdminTestimonials();
+    }
+
+    function renderBrandInfo() {
+      const c = siteConfig;
+      document.getElementById("brand-name-header").textContent = c.brandName || "Ateliê Fabíola Santos";
+      document.getElementById("footer-brand").textContent = c.brandName || "Ateliê Fabíola Santos";
+      document.getElementById("hero-city-label").textContent = c.city || "Paraisópolis - MG";
+      document.getElementById("location-city-text").textContent = c.city || "Paraisópolis - MG";
+      document.getElementById("footer-city").textContent = c.city || "Paraisópolis - MG";
+
+      const instaUrl = c.instagram || "https://www.instagram.com/fabiola.santos.18847";
+      document.getElementById("header-instagram-btn").href = instaUrl;
+      document.getElementById("location-insta-link").href = instaUrl;
+      document.getElementById("footer-insta").href = instaUrl;
+
+      document.getElementById("chat-status-note").textContent = c.moderateChat
+        ? "Os recados passam por moderação antes de aparecer no mural."
+        : "Seu recado aparece na hora no nosso mural!";
+
+      document.getElementById("cfg-brand").value = c.brandName || "";
+      document.getElementById("cfg-whatsapp").value = c.whatsapp || "";
+      document.getElementById("cfg-instagram").value = c.instagram || "";
+      document.getElementById("cfg-city").value = c.city || "";
+      document.getElementById("cfg-moderate-chat").checked = !!c.moderateChat;
+
+      const badge = document.getElementById("cloudinary-status-badge");
+      if (cloudinaryReady) {
+        badge.textContent = "Cloudinary Ativo (500+ fotos)";
+        badge.className = "ml-2 inline-block px-2 py-0.5 rounded-full text-[10px] font-medium bg-emerald-50 text-emerald-700 border border-emerald-200";
+      } else {
+        badge.textContent = "Cloudinary pendente";
+        badge.className = "ml-2 inline-block px-2 py-0.5 rounded-full text-[10px] font-medium bg-amber-50 text-amber-700 border border-amber-200";
+      }
+    }
+
+    function renderCategoryFilters() {
+      const container = document.getElementById("category-filters");
+      const cats = ["Todos", ...(siteConfig.categories || [])];
+      if (!cats.includes(activeCategory)) activeCategory = "Todos";
+
+      container.innerHTML = cats.map(cat => {
+        const active = cat === activeCategory;
+        return `<button onclick="setActiveCategory('${escapeAttr(cat)}')"
+          class="px-4 py-2 rounded-full text-xs sm:text-sm font-medium whitespace-nowrap transition ${
+            active
+              ? "bg-rosaAntigo text-white shadow-sm"
+              : "bg-creme text-marromSuave border border-rosaCha hover:border-rosaAntigo/50"
+          }">${escapeHtml(cat)}</button>`;
+      }).join("");
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("products-grid");
+      const empty = document.getElementById("empty-products");
+      const loadMoreWrap = document.getElementById("products-load-more-wrap");
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = products.filter(p => {
+        const matchCat = activeCategory === "Todos" || p.category === activeCategory;
+        const matchSearch = !q ||
+          (p.name || "").toLowerCase().includes(q) ||
+          (p.category || "").toLowerCase().includes(q) ||
+          (p.description || "").toLowerCase().includes(q);
+        return matchCat && matchSearch;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        loadMoreWrap.classList.add("hidden");
+        return;
+      }
+
+      empty.classList.add("hidden");
+      const slice = filtered.slice(0, visibleProductsCount);
+      const remaining = filtered.length - slice.length;
+
+      if (remaining > 0) {
+        loadMoreWrap.classList.remove("hidden");
+        document.getElementById("products-remaining-count").textContent = remaining;
+      } else {
+        loadMoreWrap.classList.add("hidden");
+      }
+
+      grid.innerHTML = slice.map(p => `
+        <article class="bg-white rounded-2xl border border-rosaCha shadow-card overflow-hidden flex flex-col hover:shadow-soft transition">
+          <div class="aspect-[4/3] bg-rosaCha/35 relative overflow-hidden flex items-center justify-center">
+            ${p.image
+              ? `<img src="${optimizeCloudinaryUrl(p.image, 700)}" alt="${escapeAttr(p.name)}" class="w-full h-full object-cover" loading="lazy" decoding="async" />`
+              : `<div class="text-center p-6 text-marromSuave/50">
+                   <svg class="w-9 h-9 mx-auto mb-2 opacity-50" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                     <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                     <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                     <polyline points="21 15 16 10 5 21"></polyline>
+                   </svg>
+                   <span class="text-xs">Foto do produto</span>
+                 </div>`
+            }
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/90 backdrop-blur text-[11px] font-medium text-marromSuave border border-rosaCha">
+              ${escapeHtml(p.category || "")}
+            </span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <h3 class="font-serif text-lg font-semibold text-marrom mb-1.5">${escapeHtml(p.name)}</h3>
+            <p class="text-xs sm:text-sm text-marromSuave leading-relaxed mb-4 flex-1">${escapeHtml(p.description || "")}</p>
+            <div class="pt-3 border-t border-rosaCha/70 flex items-center justify-between gap-3">
+              <span class="text-sm font-semibold text-dourado">
+                ${escapeHtml(p.price || "Sob consulta")}
+              </span>
+              <button onclick="orderProductWhatsApp('${escapeAttr(p.name)}', '${escapeAttr(p.category || '')}')"
+                      class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-marrom/25 text-marrom hover:border-marrom hover:bg-creme text-xs font-medium transition">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span>Pedir</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    window.loadMoreProducts = () => {
+      visibleProductsCount += PRODUCTS_PAGE_SIZE;
+      renderProducts();
+    };
+
+    function renderQuickOrderButtons() {
+      document.getElementById("quick-order-categories").innerHTML = (siteConfig.categories || []).map(cat => `
+        <button onclick="orderCategoryWhatsApp('${escapeAttr(cat)}')"
+                class="px-4 py-2 rounded-full bg-white border border-rosaAntigo/35 text-xs sm:text-sm font-medium text-marrom hover:border-rosaAntigo hover:text-rosaEscuro shadow-sm transition">
+          ${escapeHtml(cat)} →
+        </button>
+      `).join("");
+    }
+
+    function renderGalleryFilters() {
+      const container = document.getElementById("gallery-filters");
+      const cats = ["Todos", ...(siteConfig.categories || [])];
+      if (!cats.includes(activeGalleryCategory)) activeGalleryCategory = "Todos";
+      container.innerHTML = cats.map(cat => `
+        <button onclick="setGalleryCategory('${escapeAttr(cat)}')"
+                class="px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition ${
+                  cat === activeGalleryCategory
+                    ? "bg-marrom text-white"
+                    : "bg-white border border-rosaCha text-marromSuave hover:border-rosaAntigo"
+                }">${escapeHtml(cat)}</button>
+      `).join("");
+    }
+
+    function renderGallery() {
+      const grid = document.getElementById("gallery-grid");
+      const empty = document.getElementById("empty-gallery");
+      const loadMoreWrap = document.getElementById("gallery-load-more-wrap");
+      const filtered = gallery.filter(g => activeGalleryCategory === "Todos" || g.category === activeGalleryCategory);
+
+      if (!filtered.length) {
+        grid.innerHTML = "";
+        empty.classList.remove("hidden");
+        loadMoreWrap.classList.add("hidden");
+        return;
+      }
+
+      empty.classList.add("hidden");
+      const slice = filtered.slice(0, visibleGalleryCount);
+      const remaining = filtered.length - slice.length;
+
+      if (remaining > 0) {
+        loadMoreWrap.classList.remove("hidden");
+        document.getElementById("gallery-remaining-count").textContent = remaining;
+      } else {
+        loadMoreWrap.classList.add("hidden");
+      }
+
+      grid.innerHTML = slice.map(g => `
+        <button onclick="openLightbox('${escapeAttr(optimizeCloudinaryUrl(g.image, 1400))}', '${escapeAttr(g.caption || g.category || '')}')"
+                class="group relative aspect-square rounded-2xl overflow-hidden bg-rosaCha/30 border border-rosaCha">
+          <img src="${optimizeCloudinaryUrl(g.image, 480)}" alt="${escapeAttr(g.caption || '')}" class="w-full h-full object-cover group-hover:scale-105 transition duration-300" loading="lazy" decoding="async" />
+          ${g.caption ? `<div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/65 to-transparent p-3 text-left"><span class="text-xs text-white font-medium">${escapeHtml(g.caption)}</span></div>` : ""}
+        </button>
+      `).join("");
+    }
+
+    window.loadMoreGallery = () => {
+      visibleGalleryCount += GALLERY_PAGE_SIZE;
+      renderGallery();
+    };
+
+    function renderTestimonials() {
+      const list = document.getElementById("testimonials-list");
+      const empty = document.getElementById("empty-testimonials");
+      const approved = testimonials.filter(t => t.approved !== false);
+
+      if (!approved.length) {
+        list.innerHTML = "";
+        empty.classList.remove("hidden");
+        return;
+      }
+      empty.classList.add("hidden");
+      list.innerHTML = approved.map(t => `
+        <div class="bg-white rounded-2xl p-5 border border-rosaCha shadow-card">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <strong class="text-sm font-semibold text-marrom">${escapeHtml(t.nome)}</strong>
+            <span class="text-dourado text-sm tracking-tight">${"★".repeat(t.rating || 5)}${"☆".repeat(5 - (t.rating || 5))}</span>
+          </div>
+          <p class="text-sm text-marromSuave leading-relaxed">${escapeHtml(t.mensagem)}</p>
+          ${t.resposta ? `
+            <div class="mt-3 pl-3.5 border-l-2 border-rosaAntigo bg-creme rounded-r-xl p-3">
+              <span class="block text-[11px] font-semibold text-rosaEscuro mb-0.5">${escapeHtml(siteConfig.brandName || "Ateliê")} respondeu:</span>
+              <p class="text-xs text-marromSuave">${escapeHtml(t.resposta)}</p>
+            </div>
+          ` : ""}
+        </div>
+      `).join("");
+    }
+
+    // =========================================================
+    // WHATSAPP & INTERAÇÕES PÚBLICAS
+    // =========================================================
+    function buildWhatsAppUrl(text) {
+      const phone = (siteConfig.whatsapp || "").replace(/\D/g, "");
+      if (!phone) {
+        showToast("WhatsApp ainda não configurado no Painel Administrativo.");
+        return null;
+      }
+      return `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+    }
+
+    window.openWhatsAppGeneral = () => {
+      const url = buildWhatsAppUrl("Olá! Vim pelo catálogo online do Ateliê Fabíola Santos e gostaria de fazer um pedido personalizado.");
+      if (url) window.open(url, "_blank", "noopener,noreferrer");
+    };
+
+    window.orderProductWhatsApp = (name, category) => {
+      const url = buildWhatsAppUrl(`Olá! Gostaria de fazer um pedido de *${name}* (${category}) que vi no catálogo online.`);
+      if (url) window.open(url, "_blank", "noopener,noreferrer");
+    };
+
+    window.orderCategoryWhatsApp = (category) => {
+      const url = buildWhatsAppUrl(`Olá! Gostaria de encomendar itens da categoria *${category}* do catálogo online.`);
+      if (url) window.open(url, "_blank", "noopener,noreferrer");
+    };
+
+    window.setActiveCategory = (cat) => {
+      activeCategory = cat;
+      visibleProductsCount = PRODUCTS_PAGE_SIZE;
+      renderCategoryFilters();
+      renderProducts();
+    };
+
+    window.setGalleryCategory = (cat) => {
+      activeGalleryCategory = cat;
+      visibleGalleryCount = GALLERY_PAGE_SIZE;
+      renderGalleryFilters();
+      renderGallery();
+    };
+
+    document.getElementById("catalog-search").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      visibleProductsCount = PRODUCTS_PAGE_SIZE;
+      renderProducts();
+    });
+
+    window.openLightbox = (src, caption) => {
+      document.getElementById("lightbox-img").src = src;
+      document.getElementById("lightbox-caption").textContent = caption || "";
+      document.getElementById("lightbox-modal").classList.remove("hidden");
+    };
+
+    window.closeLightbox = () => {
+      document.getElementById("lightbox-modal").classList.add("hidden");
+    };
+
+    // Estrelas do chat
+    function renderStarSelector(val = 5) {
+      document.getElementById("chat-rating").value = val;
+      document.getElementById("star-selector").innerHTML = [1, 2, 3, 4, 5].map(n => `
+        <button type="button" onclick="setStarRating(${n})" class="text-xl transition ${n <= val ? "text-dourado" : "text-gray-300"}">★</button>
+      `).join("");
+    }
+    window.setStarRating = renderStarSelector;
+    renderStarSelector(5);
+
+    // Enviar depoimento
+    document.getElementById("testimonial-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const nome = document.getElementById("chat-name").value.trim();
+      const mensagem = document.getElementById("chat-message").value.trim();
+      const rating = Number(document.getElementById("chat-rating").value) || 5;
+      if (!nome || !mensagem) return;
+
+      const novo = {
+        nome,
+        mensagem,
+        rating,
+        approved: !siteConfig.moderateChat,
+        resposta: "",
+        createdAt: Date.now()
+      };
+
+      if (firebaseReady) {
+        try {
+          await addDoc(collection(db, "depoimentos"), novo);
+        } catch (err) {
+          console.error(err);
+          showToast("Erro ao enviar recado. Tente novamente.");
+          return;
+        }
+      } else {
+        testimonials.unshift({ id: "local-" + Date.now(), ...novo });
+        renderTestimonials();
+        renderAdminTestimonials();
+      }
+
+      e.target.reset();
+      renderStarSelector(5);
+      showToast(siteConfig.moderateChat
+        ? "Recado enviado! Assim que aprovado, aparecerá no mural."
+        : "Obrigada! Seu recado já está no mural.");
+    });
+
+    // =========================================================
+    // LOGIN COM GOOGLE & CONTROLE DE ACESSO ADMIN
+    // =========================================================
+    window.openAdminGate = () => {
+      if (currentUser && currentUser.email.toLowerCase() === ADMIN_EMAIL) {
+        openAdminModal();
+        return;
+      }
+      document.getElementById("login-error-box").classList.add("hidden");
+      document.getElementById("firebase-not-configured-note").classList.toggle("hidden", firebaseReady);
+      document.getElementById("login-modal").classList.remove("hidden");
+    };
+
+    window.closeLoginModal = () => document.getElementById("login-modal").classList.add("hidden");
+
+    window.signInWithGoogle = async () => {
+      const errBox = document.getElementById("login-error-box");
+      errBox.classList.add("hidden");
+
+      if (!firebaseReady) {
+        errBox.textContent = "Configure o Firebase em firebase-config.js para habilitar o Login com Google.";
+        errBox.classList.remove("hidden");
+        return;
+      }
+
+      try {
+        const provider = new GoogleAuthProvider();
+        provider.setCustomParameters({ prompt: "select_account" });
+        const result = await signInWithPopup(auth, provider);
+        const email = (result.user.email || "").toLowerCase();
+
+        if (email !== ADMIN_EMAIL) {
+          await signOut(auth);
+          errBox.textContent = `Acesso negado. A conta "${email}" não tem permissão para acessar este painel.`;
+          errBox.classList.remove("hidden");
+          return;
+        }
+
+        currentUser = result.user;
+        document.getElementById("admin-user-email").textContent = result.user.email;
+        closeLoginModal();
+        openAdminModal();
+        showToast("Bem-vinda ao Painel Administrativo!");
+      } catch (err) {
+        console.error(err);
+        errBox.textContent = "Não foi possível concluir o login com o Google. Verifique se o domínio está autorizado no Firebase.";
+        errBox.classList.remove("hidden");
+      }
+    };
+
+    window.signOutAdmin = async () => {
+      if (firebaseReady && auth) await signOut(auth);
+      currentUser = null;
+      closeAdminModal();
+      showToast("Você saiu da conta administrativa.");
+    };
+
+    function openAdminModal() {
+      renderBrandInfo();
+      renderAdminCategories();
+      renderAdminProducts();
+      renderAdminGallery();
+      renderAdminTestimonials();
+      document.getElementById("admin-modal").classList.remove("hidden");
+    }
+
+    window.closeAdminModal = () => document.getElementById("admin-modal").classList.add("hidden");
+
+    window.switchAdminTab = (tab) => {
+      document.querySelectorAll(".admin-panel").forEach(p => p.classList.add("hidden"));
+      document.getElementById(`tab-${tab}`).classList.remove("hidden");
+      document.querySelectorAll(".admin-tab").forEach(btn => {
+        const active = btn.dataset.tab === tab;
+        btn.classList.toggle("border-rosaAntigo", active);
+        btn.classList.toggle("text-rosaEscuro", active);
+        btn.classList.toggle("font-semibold", active);
+        btn.classList.toggle("border-transparent", !active);
+        btn.classList.toggle("text-marromSuave", !active);
+      });
+    };
+
+    // =========================================================
+    // CRUD DO PAINEL ADMINISTRATIVO (COLEÇÕES SEPARADAS + CLOUDINARY)
+    // =========================================================
+    function renderAdminCategories() {
+      const catOptions = (siteConfig.categories || []).map(c => `<option value="${escapeAttr(c)}">${escapeHtml(c)}</option>`).join("");
+      document.getElementById("prod-category").innerHTML = catOptions;
+      document.getElementById("gal-category").innerHTML = catOptions;
+
+      document.getElementById("admin-categories-list").innerHTML = (siteConfig.categories || []).map(c => `
+        <div class="bg-white px-4 py-3 rounded-xl border border-rosaCha flex items-center justify-between">
+          <span class="text-sm font-medium text-marrom">${escapeHtml(c)}</span>
+          <button onclick="deleteCategory('${escapeAttr(c)}')" class="text-xs text-red-600 hover:underline">Remover</button>
+        </div>
+      `).join("");
+    }
+
+    function renderAdminProducts() {
+      document.getElementById("admin-products-count").textContent = products.length;
+      const q = adminProdSearch.trim().toLowerCase();
+      const filtered = products.filter(p => !q || (p.name || "").toLowerCase().includes(q) || (p.category || "").toLowerCase().includes(q));
+
+      document.getElementById("admin-products-list").innerHTML = filtered.slice(0, 60).map(p => `
+        <div class="bg-white p-3.5 rounded-xl border border-rosaCha flex items-center justify-between gap-3">
+          <div class="flex items-center gap-3 min-w-0">
+            <div class="w-12 h-12 rounded-lg bg-rosaCha/40 overflow-hidden shrink-0">
+              ${p.image ? `<img src="${optimizeCloudinaryUrl(p.image, 160)}" class="w-full h-full object-cover" loading="lazy" />` : ""}
+            </div>
+            <div class="min-w-0">
+              <p class="text-sm font-semibold text-marrom truncate">${escapeHtml(p.name)}</p>
+              <p class="text-xs text-marromSuave truncate">${escapeHtml(p.category)} • ${escapeHtml(p.price || "Sob consulta")}</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="editProduct('${p.id}')" class="px-3 py-1 rounded-full border border-rosaCha text-xs text-marrom hover:bg-creme">Editar</button>
+            <button onclick="deleteProduct('${p.id}')" class="px-3 py-1 rounded-full border border-red-200 text-xs text-red-600 hover:bg-red-50">Excluir</button>
+          </div>
+        </div>
+      `).join("") || `<p class="text-xs text-marromSuave">Nenhum produto encontrado.</p>`;
+    }
+
+    document.getElementById("admin-prod-search").addEventListener("input", (e) => {
+      adminProdSearch = e.target.value;
+      renderAdminProducts();
+    });
+
+    function renderAdminGallery() {
+      document.getElementById("admin-gallery-count").textContent = gallery.length;
+      document.getElementById("admin-gallery-list").innerHTML = gallery.slice(0, 80).map(g => `
+        <div class="relative rounded-xl overflow-hidden border border-rosaCha aspect-square bg-white">
+          <img src="${optimizeCloudinaryUrl(g.image, 260)}" class="w-full h-full object-cover" loading="lazy" />
+          <button onclick="deleteGalleryItem('${g.id}')" class="absolute top-1.5 right-1.5 w-6 h-6 rounded-full bg-black/65 text-white text-xs">✕</button>
+        </div>
+      `).join("") || `<p class="text-xs text-marromSuave col-span-full">Nenhuma foto publicada na galeria.</p>`;
+    }
+
+    function renderAdminTestimonials() {
+      document.getElementById("admin-testimonials-list").innerHTML = testimonials.map(t => `
+        <div class="bg-white p-4 rounded-xl border border-rosaCha space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div>
+              <strong class="text-sm text-marrom">${escapeHtml(t.nome)}</strong>
+              <span class="ml-2 text-xs px-2 py-0.5 rounded-full ${t.approved !== false ? "bg-emerald-50 text-emerald-700" : "bg-amber-50 text-amber-700"}">
+                ${t.approved !== false ? "Visível no site" : "Aguardando aprovação"}
+              </span>
+            </div>
+            <div class="flex items-center gap-2">
+              <button onclick="toggleTestimonialApproval('${t.id}', ${t.approved === false})" class="text-xs px-3 py-1 rounded-full border border-rosaCha hover:bg-creme">
+                ${t.approved !== false ? "Ocultar" : "Aprovar"}
+              </button>
+              <button onclick="deleteTestimonial('${t.id}')" class="text-xs text-red-600 hover:underline">Excluir</button>
+            </div>
+          </div>
+          <p class="text-xs text-marromSuave">${escapeHtml(t.mensagem)}</p>
+          <div class="flex gap-2">
+            <input id="reply-${t.id}" type="text" value="${escapeAttr(t.resposta || "")}" placeholder="Responder como Ateliê..."
+                   class="flex-1 px-3 py-1.5 rounded-lg bg-creme border border-rosaCha text-xs" />
+            <button onclick="replyTestimonial('${t.id}')" class="px-3 py-1.5 rounded-lg bg-marrom text-white text-xs">Responder</button>
+          </div>
+        </div>
+      `).join("") || `<p class="text-xs text-marromSuave">Nenhum depoimento recebido ainda.</p>`;
+    }
+
+    // Salvar Produto (com upload para Cloudinary se selecionou foto)
+    document.getElementById("admin-product-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const btn = document.getElementById("prod-submit-btn");
+      const status = document.getElementById("prod-upload-status");
+      const file = document.getElementById("prod-image-file").files[0];
+      let imageUrl = document.getElementById("prod-image-url").value;
+
+      btn.disabled = true;
+      btn.textContent = "Salvando...";
+
+      try {
+        if (file) {
+          status.textContent = "Enviando foto para o Cloudinary...";
+          status.classList.remove("hidden");
+          imageUrl = await uploadImageToCloudinary(file);
+        }
+
+        const id = document.getElementById("prod-id").value;
+        const payload = {
+          name: document.getElementById("prod-name").value.trim(),
+          category: document.getElementById("prod-category").value,
+          price: document.getElementById("prod-price").value.trim(),
+          description: document.getElementById("prod-desc").value.trim(),
+          image: imageUrl || "",
+          createdAt: Date.now()
+        };
+
+        if (firebaseReady) {
+          if (id) {
+            const { createdAt, ...updateFields } = payload;
+            await updateDoc(doc(db, "produtos", id), updateFields);
+          } else {
+            await addDoc(collection(db, "produtos"), payload);
+          }
+        }
+        resetProductForm();
+        showToast("Produto salvo com sucesso!");
+      } catch (err) {
+        console.error(err);
+        showToast(err.message || "Erro ao salvar produto.");
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "Salvar Produto";
+        status.classList.add("hidden");
+      }
+    });
+
+    window.editProduct = (id) => {
+      const p = products.find(x => x.id === id);
+      if (!p) return;
+      document.getElementById("product-form-title").textContent = "Editar Produto";
+      document.getElementById("prod-id").value = p.id;
+      document.getElementById("prod-name").value = p.name;
+      document.getElementById("prod-category").value = p.category;
+      document.getElementById("prod-price").value = p.price || "";
+      document.getElementById("prod-desc").value = p.description || "";
+      document.getElementById("prod-image-url").value = p.image || "";
+    };
+
+    window.resetProductForm = () => {
+      document.getElementById("product-form-title").textContent = "Adicionar Novo Produto";
+      document.getElementById("admin-product-form").reset();
+      document.getElementById("prod-id").value = "";
+      document.getElementById("prod-image-url").value = "";
+    };
+
+    window.deleteProduct = async (id) => {
+      if (!confirm("Remover este produto do catálogo?")) return;
+      if (firebaseReady) await deleteDoc(doc(db, "produtos", id));
+      showToast("Produto removido.");
+    };
+
+    // Categorias
+    document.getElementById("admin-category-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const name = document.getElementById("new-category-name").value.trim();
+      if (!name || siteConfig.categories.includes(name)) return;
+      siteConfig.categories.push(name);
+      await saveSiteConfig();
+      e.target.reset();
+      showToast("Categoria adicionada!");
+    });
+
+    window.deleteCategory = async (name) => {
+      if (!confirm(`Remover a categoria "${name}"?`)) return;
+      siteConfig.categories = siteConfig.categories.filter(c => c !== name);
+      await saveSiteConfig();
+      showToast("Categoria removida.");
+    };
+
+    // Galeria — Upload em Lote (múltiplas fotos de uma vez)
+    document.getElementById("admin-gallery-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const files = Array.from(document.getElementById("gal-image-files").files || []);
+      if (!files.length) return;
+
+      const btn = document.getElementById("gal-submit-btn");
+      const wrap = document.getElementById("gal-progress-wrap");
+      const bar = document.getElementById("gal-progress-bar");
+      const txt = document.getElementById("gal-progress-text");
+      const pct = document.getElementById("gal-progress-pct");
+
+      const category = document.getElementById("gal-category").value;
+      const caption = document.getElementById("gal-caption").value.trim();
+
+      btn.disabled = true;
+      wrap.classList.remove("hidden");
+
+      let uploaded = 0;
+      try {
+        for (let i = 0; i < files.length; i++) {
+          txt.textContent = `Enviando foto ${i + 1} de ${files.length}...`;
+          const url = await uploadImageToCloudinary(files[i]);
+          if (firebaseReady) {
+            await addDoc(collection(db, "galeria"), {
+              image: url,
+              category,
+              caption,
+              createdAt: Date.now() + i
+            });
+          }
+          uploaded++;
+          const percent = Math.round((uploaded / files.length) * 100);
+          bar.style.width = `${percent}%`;
+          pct.textContent = `${percent}%`;
+        }
+        e.target.reset();
+        showToast(`${uploaded} foto(s) publicada(s) na galeria!`);
+      } catch (err) {
+        console.error(err);
+        showToast(err.message || "Erro ao enviar fotos.");
+      } finally {
+        btn.disabled = false;
+        setTimeout(() => {
+          wrap.classList.add("hidden");
+          bar.style.width = "0%";
+        }, 1200);
+      }
+    });
+
+    window.deleteGalleryItem = async (id) => {
+      if (!confirm("Remover esta foto da galeria?")) return;
+      if (firebaseReady) await deleteDoc(doc(db, "galeria", id));
+      showToast("Foto removida.");
+    };
+
+    // Depoimentos Admin
+    window.toggleChatModeration = async (enabled) => {
+      siteConfig.moderateChat = enabled;
+      await saveSiteConfig();
+      showToast(enabled ? "Moderação manual ativada." : "Publicação automática ativada.");
+    };
+
+    document.getElementById("admin-testimonial-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const novo = {
+        nome: document.getElementById("admin-dep-name").value.trim(),
+        rating: Number(document.getElementById("admin-dep-rating").value) || 5,
+        mensagem: document.getElementById("admin-dep-msg").value.trim(),
+        approved: true,
+        resposta: "",
+        createdAt: Date.now()
+      };
+      if (firebaseReady) await addDoc(collection(db, "depoimentos"), novo);
+      e.target.reset();
+      showToast("Depoimento adicionado!");
+    });
+
+    window.toggleTestimonialApproval = async (id, approve) => {
+      if (firebaseReady) await updateDoc(doc(db, "depoimentos", id), { approved: approve });
+      showToast(approve ? "Depoimento aprovado!" : "Depoimento ocultado.");
+    };
+
+    window.replyTestimonial = async (id) => {
+      const resposta = document.getElementById(`reply-${id}`).value.trim();
+      if (firebaseReady) await updateDoc(doc(db, "depoimentos", id), { resposta });
+      showToast("Resposta salva!");
+    };
+
+    window.deleteTestimonial = async (id) => {
+      if (!confirm("Excluir este depoimento?")) return;
+      if (firebaseReady) await deleteDoc(doc(db, "depoimentos", id));
+      showToast("Depoimento excluído.");
+    };
+
+    // Configurações Gerais
+    document.getElementById("admin-config-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      siteConfig.brandName = document.getElementById("cfg-brand").value.trim() || "Ateliê Fabíola Santos";
+      siteConfig.whatsapp = document.getElementById("cfg-whatsapp").value.trim();
+      siteConfig.instagram = document.getElementById("cfg-instagram").value.trim();
+      siteConfig.city = document.getElementById("cfg-city").value.trim() || "Paraisópolis - MG";
+      await saveSiteConfig();
+      showToast("Configurações salvas!");
+    });
+
+    window.exportBackup = () => {
+      const blob = new Blob([JSON.stringify({ siteConfig, products, gallery, testimonials }, null, 2)], { type: "application/json" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "backup-atelie-fabiola-santos.json";
+      a.click();
+    };
+
+    // Utilitários
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+    }
+    function escapeAttr(str) {
+      return String(str).replace(/'/g, "\\'").replace(/"/g, "&quot;");
+    }
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => el.classList.add("hidden"), 3200);
+    }
+
+    renderAll();
+  </script>
+</body>
+</html>

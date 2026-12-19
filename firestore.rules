@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isAdmin() {
+      return request.auth != null &&
+             request.auth.token.email == 'fabiolagoulart.odonto@gmail.com';
+    }
+
+    // Configurações gerais e lista de categorias
+    match /siteData/{document=**} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Produtos em coleção separada (suporta milhares de produtos)
+    match /produtos/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Galeria de fotos em coleção separada (suporta milhares de fotos)
+    match /galeria/{docId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Mural de Carinho (Chat de Depoimentos)
+    // Visitantes podem ler e enviar novos comentários; apenas a administradora
+    // pode aprovar, ocultar, responder ou excluir
+    match /depoimentos/{docId} {
+      allow read: if true;
+      allow create: if request.resource.data.nome is string
+                    && request.resource.data.mensagem is string
+                    && request.resource.data.nome.size() > 0
+                    && request.resource.data.nome.size() <= 80
+                    && request.resource.data.mensagem.size() > 0
+                    && request.resource.data.mensagem.size() <= 600;
+      allow update, delete: if isAdmin();
+    }
+  }
+}
