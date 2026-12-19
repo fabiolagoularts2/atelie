@@ -1,35 +1,36 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-
     function isAdmin() {
       return request.auth != null &&
-             request.auth.token.email == 'fabiolagoulart.odonto@gmail.com';
+        request.auth.token.email == 'fabiolagoulart.odonto@gmail.com';
     }
 
-    match /siteData/{document=**} {
+    match /products/{docId} {
       allow read: if true;
       allow write: if isAdmin();
     }
 
-    match /produtos/{docId} {
+    match /categories/{docId} {
       allow read: if true;
       allow write: if isAdmin();
     }
 
-    match /galeria/{docId} {
+    match /gallery/{docId} {
       allow read: if true;
       allow write: if isAdmin();
     }
 
-    match /depoimentos/{docId} {
+    match /settings/{docId} {
       allow read: if true;
-      allow create: if request.resource.data.nome is string
-                    && request.resource.data.mensagem is string
-                    && request.resource.data.nome.size() > 0
-                    && request.resource.data.nome.size() <= 80
-                    && request.resource.data.mensagem.size() > 0
-                    && request.resource.data.mensagem.size() <= 600;
+      allow write: if isAdmin();
+    }
+
+    match /reviews/{docId} {
+      allow read: if true;
+      allow create: if request.resource.data.name is string
+        && request.resource.data.message is string
+        && request.resource.data.approved == false;
       allow update, delete: if isAdmin();
     }
   }

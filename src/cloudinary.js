@@ -1,31 +1,25 @@
-const CLOUD_NAME = import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || '';
-const UPLOAD_PRESET = import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET || '';
+export const CLOUDINARY_CLOUD_NAME =
+  import.meta.env.VITE_CLOUDINARY_CLOUD_NAME || '';
+export const CLOUDINARY_UPLOAD_PRESET =
+  import.meta.env.VITE_CLOUDINARY_UPLOAD_PRESET ||
+  import.meta.env.VITE_CLOUDINA_PLOAD_PRESET ||
+  'atelie_catalogo';
 
 export const isCloudinaryConfigured = Boolean(
-  CLOUD_NAME &&
-    UPLOAD_PRESET &&
-    !CLOUD_NAME.includes('COLE_SEU') &&
-    !UPLOAD_PRESET.includes('COLE_SEU')
+  CLOUDINARY_CLOUD_NAME && CLOUDINARY_UPLOAD_PRESET
 );
 
-export function optimizeCloudinaryUrl(url, width = 700) {
-  if (!url || !url.includes('res.cloudinary.com') || !url.includes('/upload/')) {
-    return url;
-  }
-  return url.replace('/upload/', `/upload/f_auto,q_auto,w_${width},c_limit/`);
-}
-
-export async function uploadImageToCloudinary(file) {
+export async function uploadToCloudinary(file) {
   if (!isCloudinaryConfigured) {
-    throw new Error('Configure VITE_CLOUDINARY_CLOUD_NAME e VITE_CLOUDINARY_UPLOAD_PRESET nas variáveis de ambiente.');
+    throw new Error('Cloudinary não configurado nas variáveis de ambiente.');
   }
 
   const formData = new FormData();
   formData.append('file', file);
-  formData.append('upload_preset', UPLOAD_PRESET);
+  formData.append('upload_preset', CLOUDINARY_UPLOAD_PRESET);
 
   const response = await fetch(
-    `https://api.cloudinary.com/v1_1/${CLOUD_NAME}/image/upload`,
+    `https://api.cloudinary.com/v1_1/${CLOUDINARY_CLOUD_NAME}/image/upload`,
     {
       method: 'POST',
       body: formData,
@@ -33,10 +27,16 @@ export async function uploadImageToCloudinary(file) {
   );
 
   if (!response.ok) {
-    const err = await response.json().catch(() => ({}));
-    throw new Error(err.error?.message || 'Erro ao enviar foto para o Cloudinary.');
+    throw new Error('Falha ao enviar imagem para o Cloudinary.');
   }
 
   const data = await response.json();
   return data.secure_url;
+}
+
+export function optimizeCloudinaryUrl(url, width = 800) {
+  if (!url || !url.includes('res.cloudinary.com') || !url.includes('/upload/')) {
+    return url;
+  }
+  return url.replace('/upload/', `/upload/f_auto,q_auto,w_${width},c_limit/`);
 }
