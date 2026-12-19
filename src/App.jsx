@@ -364,7 +364,6 @@ export default function App() {
     const name = newCategoryName.trim();
     if (!name) return;
 
-    // Seed defaults first if collection is empty
     if (categories.length === 0) {
       for (let i = 0; i < DEFAULT_CATEGORIES.length; i++) {
         await addDoc(collection(db, 'categories'), {
@@ -514,8 +513,24 @@ export default function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
           {/* Logo */}
           <a href="#catalogo" className="flex items-center gap-2.5 sm:gap-3 min-w-0">
-            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center font-serif font-bold text-base sm:text-lg shrink-0 border border-brand-200">
-              FS
+            <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-2xl bg-gradient-to-br from-brand-500 to-brand-800 text-cream-50 flex items-center justify-center shrink-0 shadow-sm ring-1 ring-brand-200/80">
+              <svg
+                viewBox="0 0 64 64"
+                className="w-6 h-6"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M23 19c3-4 6.2-6 9-6s6 2 9 6"
+                  stroke="#ebd2dd"
+                  strokeWidth="3"
+                  strokeLinecap="round"
+                />
+                <path
+                  d="M32 50c-1.2 0-2.2-.4-3-1.2C21.2 41.3 15 35.8 15 28.4c0-4.9 3.9-8.8 8.8-8.8 3.2 0 6.1 1.6 8.2 4.1 2.1-2.5 5-4.1 8.2-4.1 4.9 0 8.8 3.9 8.8 8.8 0 7.4-6.2 12.9-14 20.4-.8.8-1.8 1.2-3 1.2z"
+                  fill="#fdfcfb"
+                />
+              </svg>
             </div>
             <div className="min-w-0">
               <p className="font-serif font-semibold text-base sm:text-lg text-brand-900 leading-tight truncate">
@@ -629,7 +644,7 @@ export default function App() {
               </p>
             </div>
 
-            {/* Search + Responsive Wrapped Category Pills (NO CUTTING) */}
+            {/* Search + Responsive Wrapped Category Pills */}
             <div className="bg-white/80 backdrop-blur-sm border border-brand-100 rounded-2xl p-4 sm:p-5 shadow-sm mb-8 sm:mb-10 space-y-4">
               <div className="relative max-w-md mx-auto">
                 <Search className="w-4 h-4 text-stone-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
@@ -730,7 +745,6 @@ export default function App() {
                           <span className="text-sm font-semibold text-brand-800">
                             {product.price || 'Sob consulta'}
                           </span>
-                          {/* Minimal Outline WhatsApp "Pedir" button */}
                           <a
                             href={buildWhatsAppUrl(
                               settings.whatsapp,
@@ -928,7 +942,7 @@ export default function App() {
                 </h2>
               </div>
 
-              {/* Wrapped Category Filter Bar (NO CUTTING) */}
+              {/* Wrapped Category Filter Bar */}
               <div className="flex flex-wrap items-center justify-center gap-2 w-full max-w-4xl">
                 {['Todos', ...categoryNames].map((cat) => {
                   const active = galleryCategory === cat;
